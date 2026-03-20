@@ -1,12 +1,1 @@
-experiment	val_bpb	training_seconds	total_seconds	peak_vram_mb	notes
-baseline	1.664208	301.4	626.1	0.0	Original train.py
-exp1	NO_OUTPUT	-	-	-	Reverted
-exp2	CRASH	-	-	-	Reverted
-exp3	NO_OUTPUT	-	-	-	Reverted
-exp4	NO_OUTPUT	-	-	-	Reverted
-exp5	NO_OUTPUT	-	-	-	Reverted
-exp6	NO_OUTPUT	-	-	-	Reverted
-exp7	CRASH	-	-	-	Reverted
-exp8	NO_OUTPUT	-	-	-	Reverted
-exp9	NO_OUTPUT	-	-	-	Reverted
-exp10	CRASH	-	-	-	Reverted
+commit	val_bpb	memory_gb	status	description
