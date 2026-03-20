@@ -1,1 +1,22 @@
 commit	val_bpb	memory_gb	status	description
+5193907	1.662405	0.0	keep	baseline
+-	0.000000	0.0	crash	exp1: bad model output
+-	0.000000	0.0	crash	exp2: bad model output
+-	0.000000	0.0	crash	exp3: bad model output
+-	0.000000	0.0	crash	exp4: bad model output
+-	0.000000	0.0	crash	exp5: bad model output
+-	0.000000	0.0	crash	exp6: bad model output
+-	0.000000	0.0	crash	exp7: bad model output
+-	0.000000	0.0	crash	exp8: bad model output
+-	0.000000	0.0	crash	exp9: bad model output
+-	0.000000	0.0	crash	exp10: bad model output
+-	0.000000	0.0	crash	exp11: bad model output
+-	0.000000	0.0	crash	exp12: bad model output
+-	0.000000	0.0	crash	exp13: bad model output
+-	0.000000	0.0	crash	exp14: bad model output
+-	0.000000	0.0	crash	exp15: bad model output
+-	0.000000	0.0	crash	exp16: bad model output
+-	0.000000	0.0	crash	exp17: bad model output
+-	0.000000	0.0	crash	exp18: bad model output
+-	0.000000	0.0	crash	exp19: bad model output
+-	0.000000	0.0	crash	exp20: bad model output
